@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sankarapandian | Biotechnology Research Portfolio</title>
+    <meta name="description" content="Research-oriented biotechnology portfolio focusing on algal biotechnology, sustainable bioprocesses, and genomics.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700&family=Roboto+Mono:wght@300;400&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Animation Canvas -->
+    <canvas id="bioCanvas"></canvas>
+
+    <nav class="navbar">
+        <div class="logo">Sankarapandian<span class="active-dot">.</span></div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#resume">Resume</a></li>
+            <li><a href="#contact" class="cta-btn">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <section id="hero">
+        <div class="hero-content">
+            <span class="tagline">Biotechnology Research & Engineering</span>
+            <h1>Exploring the Frontiers of <span class="highlight">Algal Tech</span> & <span class="highlight">Genomics</span></h1>
+            <p>Developing sustainable bioprocesses and analyzing genomes to solve tomorrow's challenges.</p>
+            <div class="hero-btns">
+                <a href="#projects" class="btn primary">View Research</a>
+                <a href="resume.pdf" class="btn secondary" download><i class="fas fa-download"></i> Bio-Data</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>I am a final-year <strong>Biotechnology student</strong> with a relentless curiosity for life sciences. My journey is defined by a strong foundation in wet-lab experimentation, molecular biology, and bioprocess engineering.</p>
+                    <p>Currently, my research interests are pivoted towards <strong>sustainable bioprocesses</strong> and <strong>algal biotechnology</strong>. I am passionate about leveraging microbial systems to create eco-friendly solutions and am actively seeking a research-intensive MS program to further specialize in this domain.</p>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <span class="number">B.Tech</span>
+                            <span class="label">Biotechnology</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="number">Focus</span>
+                            <span class="label">Algal Tech</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="number">Goal</span>
+                            <span class="label">Research MS</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <!-- Placeholder for abstract bio visual if no image -->
+                    <div class="dna-helix"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title">Technical Expertise</h2>
+            <div class="skills-wrapper">
+                <div class="skill-category">
+                    <h3><i class="fas fa-flask"></i> Wet Lab & Bioprocess</h3>
+                    <ul class="skill-list">
+                        <li>Molecular Biology Techniques</li>
+                        <li>Chromatography (HPLC, GC)</li>
+                        <li>Algal Cultivation</li>
+                        <li>Biochemical Analysis</li>
+                        <li>Media Optimization</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-laptop-code"></i> Computational & Analysis</h3>
+                    <ul class="skill-list">
+                        <li>Genomic Data Analysis</li>
+                        <li>Bioinformatics Tools</li>
+                        <li>Enterococcus faecalis Genomics</li>
+                        <li>Data Visualization</li>
+                        <li>Research Documentation</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title">Research Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="card-icon"><i class="fas fa-leaf"></i></div>
+                    <div class="card-content">
+                        <h3>Conversion of Algal Biomass into Animal Feed</h3>
+                        <p class="project-summary">Valorization of residual algal biomass after agar and alginate extraction, supporting circular bioeconomy concepts.</p>
+                        <ul class="tags">
+                            <li>Sustainability</li>
+                            <li>Algal Tech</li>
+                            <li>Circular Economy</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="card-icon"><i class="fas fa-dna"></i></div>
+                    <div class="card-content">
+                        <h3>Pan-Genome Analysis of Enterococcus faecalis</h3>
+                        <p class="project-summary">Comparative genomics study to identify core genes, antimicrobial resistance (AMR) determinants, and genome plasticity mechanisms.</p>
+                        <ul class="tags">
+                            <li>Genomics</li>
+                            <li>Bioinformatics</li>
+                            <li>AMR Research</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="resume" class="section">
+        <div class="container">
+            <h2 class="section-title">Resume Snapshot</h2>
+            <div class="resume-grid">
+                <div class="resume-item">
+                    <div class="year">Present</div>
+                    <div class="resume-content">
+                        <h4>B.Tech Biotechnology</h4>
+                        <p>Final Year Student</p>
+                    </div>
+                </div>
+                <div class="resume-item">
+                    <div class="year">Internship</div>
+                    <div class="resume-content">
+                        <h4>Idhyam Paricshan Labs</h4>
+                        <p>Biochemical analysis & chromatography techniques.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="resume-download-center">
+                <a href="resume.pdf" class="btn primary big" download>Download Full Resume</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section footer-section">
+        <div class="container">
+            <h2 class="section-title">Let's Connect</h2>
+            <p class="contact-text">Always open to discussing sustainable bioprocesses and research opportunities.</p>
+            <div class="contact-links">
+                <a href="mailto:sankarapandian200523@gmail.com" class="contact-btn">
+                    <i class="fas fa-envelope"></i> sankarapandian200523@gmail.com
+                </a>
+                <a href="https://www.linkedin.com/in/sankarapandian-p-73b84a280" target="_blank" class="contact-btn">
+                    <i class="fab fa-linkedin"></i> LinkedIn
+                </a>
+            </div>
+            <footer>
+                <p>&copy; 2025 Sankarapandian. Built for Science.</p>
+            </footer>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
